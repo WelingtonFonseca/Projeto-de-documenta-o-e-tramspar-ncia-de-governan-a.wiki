@@ -3,7 +3,13 @@
 **Projeto:** Gestão de Vendas Dados
 **Versão:** 1.0
 **Data:** Maio/2026
-**Responsável:** Jonatas Menezes da Silva — RM 569091
+**Responsável:** 
+
+Welington Fonseca da Silva RM 572046
+
+Jonatas Menezes da Silva — RM 569091
+
+Mateus Mazzili RM 571386
 
 ---
 
